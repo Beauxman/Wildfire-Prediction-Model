@@ -37,6 +37,9 @@ matplotlib
 seaborn
 
 Dataset Source:
-“California Fire Petermeters All”, https://data.ca.gov/dataset/california-fire-perimeters-all/resource/e75bca7d-6320-4bac-8ef8-e9d551d76be4 
+“California Fire Petermeters All”, https://data.ca.gov/dataset/california-fire-perimeters-all/resource/e75bca7d-6320-4bac-8ef8-e9d551d76be4
+
+Associated Report:
+"Anticipating Nature’s Wrath: Predicting Wildfire Containment Difficulty", https://docs.google.com/document/d/1DcJ_7yw9uHARtktcsNfMOQqYZIMcohiC7GqJpelJo7Y/edit?usp=sharing
 
 
